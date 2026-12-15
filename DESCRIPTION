@@ -1,8 +1,8 @@
 Type: Package
 Package: mrenergy
 Title: Preprocessing functions for REMIND and other energy models using landuse data
-Version: 0.3.0
-Date: 2026-11-17
+Version: 0.3.1
+Date: 2026-12-15
 Authors@R: c(
     person("Falk", "Benke", , "benke@pik-potsdam.de", role = c("aut", "cre")),
     person("Robin", "Hasse", role = "aut"),
@@ -29,11 +29,12 @@ Imports:
     tidyr,
     tidyselect,
     readxl,
-    rlang
+    rlang,
+    utils
 Suggests:
     testthat
 Encoding: UTF-8
 LazyData: no
 Roxygen: list(markdown = TRUE)
 Config/Needs/website: tidyverse/tidytemplate
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
