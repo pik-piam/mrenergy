@@ -4,14 +4,16 @@
 \alias{convertIEA_WorldEnergyOutlook}
 \title{Convert IEA World Energy Outlook Data}
 \usage{
-convertIEA_WorldEnergyOutlook(x)
+convertIEA_WorldEnergyOutlook(x, subtype = "ExtendedData")
 }
 \arguments{
 \item{x}{magclass object to be converted}
+
+\item{subtype}{data subtype. Either "ExtendedData" or "InvestCosts"}
 }
 \description{
-Convert IEA World Energy Outlook Data
+for investment cost, the resulting data will not have NA, all missing data is filled by averages.
 }
 \author{
-Falk Benke
+Falk Benke, Simon Krogmann
 }
