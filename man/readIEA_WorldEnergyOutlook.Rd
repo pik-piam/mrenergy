@@ -4,11 +4,22 @@
 \alias{readIEA_WorldEnergyOutlook}
 \title{Read in IEA World Energy Outlook Data}
 \usage{
-readIEA_WorldEnergyOutlook()
+readIEA_WorldEnergyOutlook(subtype = "ExtendedData")
+}
+\arguments{
+\item{subtype}{data subtype. Either "ExtendedData" or "InvestCosts"}
 }
 \description{
-Read in IEA World Energy Outlook Data
+Read in IEA World Energy Outlook data. Cells which the IEA reports as \code{n.a.}
+are returned as \code{NA}.
+
+With subtype \code{"ExtendedData"} (default), read the WEO extended data files.
+
+With subtype \code{"InvestCosts"}, read power generation technology investment
+cost assumptions (capital costs, US$ 2024/kW) for the years 2024, 2035 and 2050
+from the Current Policies Scenario of
+\code{WEO2025_PG_Assumptions_by_Scenario.xlsb}.
 }
 \author{
-Falk Benke
+Falk Benke, Simon Krogmann
 }

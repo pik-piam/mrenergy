@@ -24,13 +24,15 @@ Depends:
 Imports:
     dplyr,
     magrittr,
+    openxlsx2,
     stats,
     tibble,
     tidyr,
     tidyselect,
     readxl,
     rlang,
-    utils
+    utils,
+    zoo
 Suggests:
     testthat
 Encoding: UTF-8
